@@ -1,0 +1,53 @@
+body{
+  width:100%;
+}
+
+header{
+  background: #fefe5c;
+  border:solid black;
+  margin-top: 10px;
+  text-align: center;
+}
+
+article{
+  color:#fff5c0;
+  border:solid #dfdfee;
+  margin-bottom: 20px;
+  float:left;
+}
+
+#column_1{
+  background: #fefe7d;
+  height:auto;
+  width: 50%;
+  float:left;
+}
+#column_2{
+  background: red;
+  height:auto;
+  width: 50%;
+  float:left;
+}
+
+.image{
+  width:70%;
+  float:left;
+  margin:2%;
+}
+
+
+@media screen and (max-width:600px)   {
+  header, article, section{
+    float:none;
+    width:auto;
+  }
+
+  .image{
+    width:90%;
+    margin:5%;
+  }
+  section{
+    height:auto;
+  }
+  
+}

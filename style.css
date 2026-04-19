@@ -1,0 +1,131 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Header */
+header {
+  width: 100%;
+  height: 100px;
+  background: linear-gradient(to right, #006400, #228B22);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+header h1 {
+  color: white;
+  border: 1px solid green;
+  padding: 10px 25px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  backdrop-filter: blur(5px);
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+/* Navigation */
+nav {
+  background: #02474d;
+  /* background: #FFD700; */
+  width: 100%;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  padding-left: 20px;
+}
+
+nav a {
+  margin: 0 10px;
+  padding: 5px;
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  transform: scale(1.2);
+  background-color: red;
+  color: white;
+}
+
+/* Main Layout */
+main {
+  display: flex;
+  justify-content: space-between;
+  gap: 5%;
+  padding: 10px;
+  align-items: flex-start;
+}
+
+/* Article = 60% */
+article {
+  flex: 0 0 60%;
+  padding: 10px;
+}
+
+/* Aside = 35% */
+.town {
+  flex: 0 0 35%;
+  padding: 10px;
+  background-color: #fffdaf;
+  min-height:500px;
+}
+
+/* REMOVE float completely */
+aside {
+  border-style: dotted;
+}
+
+/* Image Fix */
+aside img {
+  width: 100%;
+  height: auto;        /* ✅ FIX: no stretching */
+  max-width: 200px;    /* optional control */
+  margin: 0 auto;
+  display: block;
+  border-radius: 50%;
+  /* border: 1px solid #006400; */
+  /* box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); */
+}
+
+/* Text safety */
+article,
+.town {
+  overflow-wrap: break-word;
+}
+.image{
+  width:200px;
+  height:200px
+}
+/* Footer */
+.fixfooter {
+  width: 100%;
+  height: 80px;
+  color: #fff0f5;
+  background-color: #006400;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+}
+
+/* Hover */
+h3:hover {
+  color: #005b96;
+}
+
+/* ✅ Responsive */
+@media (max-width: 768px) {
+  main {
+    flex-direction: column;
+  
+  }
+
+  article,
+  .town {   /* ✅ FIXED (.town not town) */
+    width:100%
+  }
+}
